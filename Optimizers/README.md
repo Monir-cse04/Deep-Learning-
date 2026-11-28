@@ -1,4 +1,4 @@
-Here i will illustrate some optimizers which can overcome the problem of Gradient descent optimizes:
+Here i will illustrate some optimizers which can overcome the problem of Gradient descent :
 
 1. momentum
 2. Nestrov Accelerated Gradient (NAG)
